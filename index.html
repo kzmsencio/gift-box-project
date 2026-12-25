@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A little piece of me</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="stage">
+ <div id="box">
+  <i class="scrap a"></i><i class="scrap b"></i><i class="lace"></i>
+  <div id="items"></div>
+  <button id="lid" aria-label="Untie the ribbon and open the box">
+   <i class="rib h"></i><i class="rib v"></i>
+   <svg id="bow" viewBox="0 0 200 150"><g fill="url(#satin)" stroke="#000">
+    <path d="M95 68L55 145l18-7 10 12 25-75zM105 68l40 77-18-7-10 12-25-75z"/>
+    <path d="M100 70C55 5 0 25 12 65s60 28 88 5C128 93 176 105 188 65S145 5 100 70z"/>
+    <rect x="84" y="55" width="32" height="30" rx="10"/></g></svg>
+  </button>
+ </div>
+</div>
+<p id="hint" aria-live="polite" hidden></p>
+<nav><button id="close" hidden>Close the box</button><button id="reset" hidden>Start over</button><button id="mute">Sound on</button></nav>
+<dialog id="pop"><button id="back">← Back to the box</button><div id="content"></div></dialog>
+<svg width="0" height="0" id="defs"></svg>
+<script src="js/data.js"></script><script src="js/app.js"></script>
+</body></html>
